@@ -1,0 +1,1 @@
+- Added recommendation endpoint contract note for SC-DEMO-20260323-165745
